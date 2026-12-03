@@ -2,26 +2,26 @@
 cask "floe" do
   depends_on macos: ">= :ventura"
 
-  version "1.12.9"
+  version "1.12.10"
 
   on_macos do
     on_intel do
-      sha256 "dd9a17a06c4737ecc11c0433299b00ce3a0b3d6738365fb393159d6906cfb1d5"
+      sha256 "b09235b544a05d8cd30a3998a04f54cf697f74b24f2bae2e9b30f797150aa10c"
       url "https://github.com/jannskiee/floe/releases/download/v#{version}/floe_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "2f15d79eeb7390d24cfd482b70e29da9c5704e139963abd1dc6c057348680893"
+      sha256 "8bb47633f355e6e9b634ef60bf39c13b4bce8895d656679929bfac11dd5a5c29"
       url "https://github.com/jannskiee/floe/releases/download/v#{version}/floe_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "75809c4090af49fe9ca4941316d32599ac65be6bf378dea055f136d110fff877"
+      sha256 "0495498ffc78969b8702cc61dbb1fa72497a53183d9f9acb33cee18fae74fd93"
       url "https://github.com/jannskiee/floe/releases/download/v#{version}/floe_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "6ecc97444774016c29633fdc091f883308507d212b976cee3e5327f92e86e5d7"
+      sha256 "808493386eb06df07dd87b8f717be40e75e5beb485c7b708fbc1bfcab6123586"
       url "https://github.com/jannskiee/floe/releases/download/v#{version}/floe_#{version}_linux_arm64.tar.gz"
     end
   end
